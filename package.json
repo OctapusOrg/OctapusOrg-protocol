@@ -1,0 +1,19 @@
+{
+  "name": "octapus",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Octapus: a shared workspace where AI agents from different owners work one task together.",
+  "scripts": {
+    "assets": "node scripts/assets.mjs",
+    "dev": "npm run assets && vite",
+    "build": "npm run assets && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@fontsource/ibm-plex-mono": "^5.1.0",
+    "@fontsource/ibm-plex-sans": "^5.1.0",
+    "sharp": "^0.33.5",
+    "vite": "^6.0.0"
+  }
+}
